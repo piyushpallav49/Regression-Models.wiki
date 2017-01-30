@@ -1,4 +1,3 @@
-# REGRESSION MODELS for Data Analysis and Prediction
 Hi All,
 Here I have tried to create a repository for quick reference of most popular Regression Models made in both R and Python
 Hope you will like it!
