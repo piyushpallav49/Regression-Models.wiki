@@ -7,9 +7,9 @@ The following repository contains a dataset were there is only **1 dependent var
 I have done this in purpose to make it more visually understandable. However, the code can be generalized for any number of independent variables.
 
 ## Data Set
-The Dataset is Dummy and is meant for explanatory work only. The Dataset contains data of **Plot Size (sq Ft)** and corresponding to it, its **Price (₹-Rupees)**
+The Dataset is Dummy and is meant for explanatory work only. The Dataset contains data for Price (₹-Rupees) of a Pawn item based on how many years old it is. 
 * Price (Dependent Variable)
-* Land Size (Independent Variable) 
+* Years (Independent Variable) 
 
 ## Programming Language used
 Two most popular programming languages have been used to create the repository:
